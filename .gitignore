@@ -1,0 +1,115 @@
+# CipherChat Root .gitignore
+
+# Backend
+backend/.env
+backend/.env.local
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.egg-info/
+backend/dist/
+backend/build/
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/instance/
+backend/.DS_Store
+backend/*.log
+
+# Frontend
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/pubspec.lock
+frontend/.vscode/
+frontend/.idea/
+frontend/*.iml
+frontend/.gradle/
+frontend/.android/
+frontend/.ios/
+frontend/linux/flutter/ephemeral/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+*.vim
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node (if using npm for any tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Uploads & Temp
+uploads/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# IDE specific
+*.iml
+.gradle/
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.toolbarCache
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+
+# Logs
+*.log
+logs/
+
+# Credentials (NEVER commit these)
+*.pem
+*.key
+*.keystore
+secrets.json
+config.secret.*
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Linux
+.directory
+
+# Miscellaneous
+.venv
+env/
+ENV/
+venv.bak/
+env.bak/
